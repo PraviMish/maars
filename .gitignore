@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.vscode
+.VSCodeCounter
+
+.env
+.venv
+venv/
+ENV/
+
+.DS_Store
+
+ipynb/
+experiment_scripts/
+config_files/
