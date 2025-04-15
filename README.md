@@ -19,3 +19,6 @@ python main.py @cfg.txt
 Processed cardiac MRI data stored in `.pickle` files as [`HeartVolume`](src/lib/heart_volume) class data. Electronic health records (EHR) are tablular data stored in `.csv`. These data are loaded to compose the input dataset ([`heartdataset.py`](src/lib/datasets/heartdataset.py)). Once loaded, each MRI will be a 3D tensor, and each entry of the EHR will a 1D tensor.
 
 *TBA...*
+
+### Model Weights
+Trained model weights can be found in [weights](weights). Guides for using the weights are in active development...
